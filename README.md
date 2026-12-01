@@ -1,4 +1,6 @@
 ## hi!
 I am a programmer from Estonia 🇪🇪!
-[https://prog255.dev]
-[https://cluto.org]
+
+[prog255.dev](https://prog255.dev)
+
+[cluto.org](https://cluto.org)
